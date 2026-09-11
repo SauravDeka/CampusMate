@@ -3,3 +3,5 @@ pymupdf
 pytesseract
 sentence-transformers
 streamlit[pdf]
+python-dotenv
+google-genai
